@@ -40,3 +40,32 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+
+# ========== PARA EVITAR CONFLICTOS ==========
+
+# Lock files (MÁS IMPORTANTE - evitar conflictos entre compañeros)
+package-lock.json
+yarn.lock
+
+# Environment (seguridad)
+.env
+.env.local
+.env.*.local
+
+# Angular build artifacts
+*.ngsummary.json
+*.ngfactory.ts
+
+# Logs
+*.log
+logs/
+
+# OS generated files  
+.DS_Store?
+ehthumbs.db
+Icon?
+
+# Cache directories
+.cache/
+.parcel-cache
